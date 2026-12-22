@@ -1,0 +1,72 @@
+/* ==========================================================================
+   ZACKY Portfolio — Design Tokens
+   Color Palette:
+     Warm Cream:    #FFF9EF
+     Soft Pink:     #F5A6BD
+     Butter Yellow: #F8D75B
+     Sky Blue:      #91C9E8
+     Mint Green:    #A9D8BB
+     Dark Ink:      #242323
+     White:         #FFFFFF
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette */
+  --color-cream: #fff9ef;
+  --color-cream-dark: #f4ead8;
+  --color-pink: #f5a6bd;
+  --color-pink-soft: #fde2ea;
+  --color-yellow: #f8d75b;
+  --color-yellow-soft: #fef2c1;
+  --color-sky: #91c9e8;
+  --color-sky-soft: #dbeefa;
+  --color-mint: #a9d8bb;
+  --color-mint-soft: #dff1e5;
+  --color-ink: #242323;
+  --color-ink-soft: #4e4b47;
+  --color-ink-muted: #6f6a63;
+  --color-ink-elevated: #2f2d2d;
+  --color-white: #ffffff;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-editorial: 'Fraunces', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Borders & Neo-Editorial Offset Shadows */
+  --border-width: 2.5px;
+  --border: var(--border-width) solid var(--color-ink);
+  --border-thin: 1.75px solid var(--color-ink);
+  --border-light: 2px solid rgba(255, 249, 239, 0.24);
+  --shadow-sm: 3px 3px 0 var(--color-ink);
+  --shadow-md: 5px 5px 0 var(--color-ink);
+  --shadow-lg: 8px 8px 0 var(--color-ink);
+  --shadow-mint: 6px 6px 0 var(--color-mint);
+  --shadow-pink: 6px 6px 0 var(--color-pink);
+  --shadow-yellow: 6px 6px 0 var(--color-yellow);
+  --shadow-sky: 6px 6px 0 var(--color-sky);
+
+  /* Radii */
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-pill: 999px;
+
+  /* Spacing & Layout */
+  --container-max: 1180px;
+  --container-pad: clamp(1rem, 4vw, 2.5rem);
+  --section-pad-y: clamp(4.25rem, 8vw, 6.75rem);
+
+  /* Motion */
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snap: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Z-Layers */
+  --z-decor: 1;
+  --z-content: 5;
+  --z-nav: 100;
+  --z-modal: 500;
+  --z-intro: 900;
+}
